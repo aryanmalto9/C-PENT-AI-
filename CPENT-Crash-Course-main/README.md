@@ -130,15 +130,7 @@ I create practical cybersecurity content, teach ethical hacking, mentor aspiring
 
 ---
 
-# 🌐 Connect With Me
 
-- 📸 **Instagram:** https://instagram.com/abimelsbk
-- 💼 **LinkedIn:** https://linkedin.com/in/abimelsbk
-- 🐙 **GitHub:** https://github.com/abimelsbk
-- ▶️ **YouTube:** https://youtube.com/@abimelsbk
-- 🌍 **Website:** https://abimel.com/
-
----
 
 <div align="center">
 
