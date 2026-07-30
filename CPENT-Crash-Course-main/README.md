@@ -120,18 +120,6 @@ Contributions are always welcome!
 
 ---
 
-# 👨‍💻 Prepared By
-
-## **Abimel S B Kulumala**
-
-Cybersecurity Researcher • Offensive Security Enthusiast • Educator • Content Creator
-
-I create practical cybersecurity content, teach ethical hacking, mentor aspiring security professionals, and simplify complex security concepts for students and professionals.
-
----
-
-
-
 <div align="center">
 
 ### ⭐ If this repository helped you, consider giving it a star!
